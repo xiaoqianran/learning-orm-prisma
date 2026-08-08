@@ -2,6 +2,7 @@
 
 交互式中文 Prisma 教程：课程 + 测验 + 进度 + Schema 实验台 + 模拟工坊。
 
+**在线访问：** [https://xiaoqianran.github.io/learning-orm-prisma/](https://xiaoqianran.github.io/learning-orm-prisma/)  
 **仓库：** [https://github.com/xiaoqianran/learning-orm-prisma](https://github.com/xiaoqianran/learning-orm-prisma)
 
 结构参考：[learning-vue3](https://github.com/xiaoqianran/learning-vue3)
@@ -71,6 +72,17 @@ npm run build
 # GitHub Pages：
 npm run build:pages
 ```
+
+---
+
+## 部署（GitHub Pages）
+
+本仓库通过 **GitHub Actions** 自动部署到 Pages：
+
+- Workflow：`.github/workflows/deploy-pages.yml`
+- 触发：推送到 `main` 或手动 `workflow_dispatch`
+- Pages 源：**GitHub Actions**
+- 站点：https://xiaoqianran.github.io/learning-orm-prisma/
 
 ---
 
